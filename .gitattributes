@@ -1,0 +1,4 @@
+# Keep the PowerShell script byte-for-byte (UTF-8 with BOM is required by Windows PowerShell 5.1 for non-ASCII text).
+*.ps1 -text
+*.gif binary
+*.png binary

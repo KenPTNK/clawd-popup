@@ -1,0 +1,13 @@
+{
+  "name": "clawd-popup",
+  "version": "1.0.0",
+  "description": "Know the moment Claude Code is done or needs you: an animated popup above your taskbar, with Clawd walking on top. Click it to jump back to the terminal. Windows.",
+  "author": {
+    "name": "KenPTNK",
+    "url": "https://github.com/KenPTNK"
+  },
+  "homepage": "https://github.com/KenPTNK/clawd-popup",
+  "repository": "https://github.com/KenPTNK/clawd-popup",
+  "license": "MIT",
+  "keywords": ["notification", "popup", "windows", "clawd", "hooks", "productivity"]
+}

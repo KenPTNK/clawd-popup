@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "clawd-popup",
+  "description": "Animated desktop popup for Claude Code on Windows.",
+  "owner": {
+    "name": "KenPTNK",
+    "url": "https://github.com/KenPTNK"
+  },
+  "plugins": [
+    {
+      "name": "clawd-popup",
+      "description": "An animated popup above your taskbar when Claude Code finishes or needs you, with Clawd walking on top. Click to jump back to the terminal.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
