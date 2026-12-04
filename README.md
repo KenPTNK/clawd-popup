@@ -32,6 +32,7 @@ You hand Claude Code a long task, switch to the browser, and forget about it. Or
 - **Hover to keep it open.** A newer popup politely replaces an older one instead of stacking.
 - **Smooth.** Animations are driven by the screen's own refresh (~60 fps); Clawd snaps to whole pixels so the art stays crisp.
 - **Zero dependencies.** One PowerShell script using what Windows already ships (WPF). No Node, no Python, no installer, no network calls.
+- **Zero tokens.** It is hooks only: nothing is added to Claude's context, so it costs nothing per session.
 
 ## Install
 
